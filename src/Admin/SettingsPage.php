@@ -154,21 +154,11 @@ final class SettingsPage {
 	}
 
 	/**
-	 * Registers the option, sections and fields.
+	 * Registers the sections and fields (the option itself is registered on init).
 	 *
 	 * @return void
 	 */
 	public function register_settings() {
-		register_setting(
-			Settings::GROUP,
-			Settings::OPTION,
-			array(
-				'type'              => 'array',
-				'sanitize_callback' => array( Settings::class, 'sanitize' ),
-				'show_in_rest'      => false,
-			)
-		);
-
 		$this->register_chat_fields();
 		$this->register_agent_fields();
 		$this->register_hours_fields();

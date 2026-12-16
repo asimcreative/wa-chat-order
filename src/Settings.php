@@ -53,6 +53,24 @@ final class Settings {
 	const BOOLEANS = array( 'enabled', 'new_tab', 'show_label', 'show_desktop', 'show_mobile', 'include_front_page', 'hours_enabled', 'product_enabled', 'hide_add_to_cart', 'cart_enabled' );
 
 	/**
+	 * Registers the option so every update_option() call is sanitised,
+	 * not only saves from the settings screen. Runs on `init`.
+	 *
+	 * @return void
+	 */
+	public static function register() {
+		register_setting(
+			self::GROUP,
+			self::OPTION,
+			array(
+				'type'              => 'array',
+				'sanitize_callback' => array( __CLASS__, 'sanitize' ),
+				'show_in_rest'      => false,
+			)
+		);
+	}
+
+	/**
 	 * Default values.
 	 *
 	 * @return array<string, mixed>
