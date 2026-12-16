@@ -151,6 +151,28 @@ final class WhatsApp {
 	}
 
 	/**
+	 * Escapes a WhatsApp URL for an href attribute.
+	 *
+	 * esc_url() strips encoded line breaks (%0A), which would flatten every
+	 * multi-line message. Links produced by LinkBuilder contain nothing but
+	 * the WhatsApp origin and percent-encoded text, so for those esc_attr()
+	 * is enough. Anything else (e.g. a URL changed through a filter) still
+	 * goes through esc_url().
+	 *
+	 * @param string $url URL.
+	 * @return string Escaped URL.
+	 */
+	public static function esc_link( $url ) {
+		$url = (string) $url;
+
+		if ( 1 === preg_match( '#^https://(?:wa\.me/\d+|api\.whatsapp\.com/send\?phone=\d+)(?:[?&]text=[A-Za-z0-9\-_.~%]*)?$#', $url ) ) {
+			return esc_attr( $url );
+		}
+
+		return esc_url( $url );
+	}
+
+	/**
 	 * Attributes for links that should open in a new tab, when enabled.
 	 *
 	 * @return string Ready-to-print attribute string (leading space included) or "".

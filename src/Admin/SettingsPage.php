@@ -10,6 +10,7 @@ namespace WAChatOrder\Admin;
 use WAChatOrder\Settings;
 use WAChatOrder\Support\BusinessHours;
 use WAChatOrder\Support\LinkBuilder;
+use WAChatOrder\WhatsApp;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -499,7 +500,7 @@ final class SettingsPage {
 				if ( '' !== $test_url ) {
 					printf(
 						' <a href="%1$s" target="_blank" rel="noopener noreferrer">%2$s<span class="screen-reader-text"> %3$s</span></a>',
-						esc_url( $test_url ),
+						WhatsApp::esc_link( $test_url ),
 						esc_html__( 'Test link', 'wa-chat-order' ),
 						esc_html__( '(opens in a new tab)', 'wa-chat-order' )
 					);

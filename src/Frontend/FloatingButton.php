@@ -249,7 +249,7 @@ final class FloatingButton {
 
 		printf(
 			'<a class="wacho-button" href="%1$s"%2$s title="%3$s"%4$s>%5$s<span class="wacho-button__label">%6$s</span></a>',
-			esc_url( $main_url ),
+			WhatsApp::esc_link( $main_url ),
 			$target, // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Static attributes.
 			esc_attr( $label ),
 			$picker ? ' data-wacho-toggle="wacho-panel"' : '',
@@ -301,7 +301,7 @@ final class FloatingButton {
 
 			printf(
 				'<li><a class="wacho-agent" href="%1$s"%2$s><span class="wacho-agent__avatar" aria-hidden="true">%3$s</span><span class="wacho-agent__text"><span class="wacho-agent__name">%4$s</span>%5$s</span>%6$s</a></li>',
-				esc_url( $url ),
+				WhatsApp::esc_link( $url ),
 				$target, // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Static attributes.
 				esc_html( $initial ),
 				esc_html( $name ),
