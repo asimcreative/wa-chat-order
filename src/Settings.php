@@ -184,7 +184,7 @@ final class Settings {
 	 * @return array<string, mixed>
 	 */
 	public static function sanitize( $input ) {
-		$input   = is_array( $input ) ? wp_unslash( $input ) : array();
+		$input   = is_array( $input ) ? $input : array(); // options.php already unslashes $_POST.
 		$current = get_option( self::OPTION, array() );
 		$current = array_merge( self::defaults(), is_array( $current ) ? array_intersect_key( $current, self::defaults() ) : array() );
 
