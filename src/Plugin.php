@@ -34,11 +34,16 @@ final class Plugin {
 
 		add_action( 'init', array( __CLASS__, 'load_textdomain' ) );
 		add_action( 'init', array( Settings::class, 'register' ) );
+		add_action( 'init', array( Frontend\Assets::class, 'register' ) );
 
 		if ( is_admin() ) {
 			( new Admin\SettingsPage() )->register();
 		} else {
 			( new Frontend\FloatingButton() )->register();
+		}
+
+		if ( class_exists( 'WooCommerce' ) ) {
+			( new WooCommerce\ProductButton() )->register();
 		}
 	}
 

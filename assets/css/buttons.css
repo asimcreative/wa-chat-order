@@ -1,0 +1,110 @@
+/* WA Chat & Order - inline, product and cart buttons. */
+
+.wacho-order,
+.wacho-inline {
+	--wacho-bg: #25d366;
+	--wacho-fg: #ffffff;
+}
+
+.wacho-order {
+	flex-basis: 100%;
+	margin: 12px 0;
+}
+
+.wacho-order-button,
+.wacho-inline-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	box-sizing: border-box;
+	min-height: 44px;
+	padding: 10px 20px;
+	border: 0;
+	border-radius: 6px;
+	background: var(--wacho-bg);
+	color: var(--wacho-fg);
+	font-weight: 600;
+	line-height: 1.3;
+	text-align: center;
+	text-decoration: none;
+	cursor: pointer;
+	transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.wacho-order-button:hover,
+.wacho-order-button:focus,
+.wacho-inline-button:hover,
+.wacho-inline-button:focus {
+	color: var(--wacho-fg);
+	text-decoration: none;
+	filter: brightness(0.94);
+}
+
+.wacho-order-button:focus-visible,
+.wacho-inline-button:focus-visible {
+	outline: 3px solid #1d2327;
+	outline-offset: 2px;
+}
+
+.wacho-order-button .wacho-icon,
+.wacho-inline-button .wacho-icon {
+	flex: none;
+}
+
+.wacho-order-button.is-disabled {
+	opacity: 0.55;
+	cursor: not-allowed;
+}
+
+.wacho-order-button--cart {
+	width: 100%;
+	margin-top: 0.75em;
+}
+
+.wacho-order--cart-block {
+	margin: 1.5em 0 0;
+	text-align: right;
+}
+
+.wacho-order--cart-block .wacho-order-button--cart {
+	width: auto;
+}
+
+.wacho-order-notice {
+	margin: 8px 0 0;
+	font-size: 0.9em;
+}
+
+.wacho-order-notice[hidden],
+.wacho-order[hidden] {
+	display: none;
+}
+
+/* Inline buttons from the shortcode and block. */
+
+.wacho-inline {
+	margin: 0 0 1em;
+}
+
+.wacho-inline.aligncenter {
+	text-align: center;
+}
+
+.wacho-inline.alignright {
+	text-align: right;
+}
+
+/* "Hide Add to cart" option on product pages. */
+
+.wacho-hide-add-to-cart .single_add_to_cart_button,
+.wacho-hide-add-to-cart .wp-block-woocommerce-product-button .single_add_to_cart_button {
+	display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wacho-order-button,
+	.wacho-inline-button {
+		transition: none;
+	}
+}
