@@ -44,6 +44,7 @@ final class Plugin {
 
 		if ( class_exists( 'WooCommerce' ) ) {
 			( new WooCommerce\ProductButton() )->register();
+			( new WooCommerce\CartButton() )->register();
 		}
 	}
 
