@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-16
+
+### Changed
+
+- README: a one-line "not affiliated with WhatsApp or Meta" note right below the introduction, linking to the Trademark section. readme.txt already carried the same note in its description.
+
 ## [1.0.0] - 2026-12-16
 
 ### Added
@@ -18,4 +24,5 @@ All notable changes to this project are documented here. The format follows [Kee
 - HPOS and Cart/Checkout blocks compatibility declarations.
 - Uninstall cleanup, translation template, PHPUnit tests and coding standards configuration.
 
+[1.0.1]: https://github.com/asimcreative/wa-chat-order/releases/tag/v1.0.1
 [1.0.0]: https://github.com/asimcreative/wa-chat-order/releases/tag/v1.0.0

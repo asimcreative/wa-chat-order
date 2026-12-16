@@ -6,7 +6,7 @@ Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 11.3
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -87,11 +87,19 @@ The plugin makes no external HTTP requests, sets no cookies and collects no data
 
 == Changelog ==
 
+= 1.0.1 - 2026-12-16 =
+
+* Documentation: the README states near the top that the plugin is not affiliated with WhatsApp or Meta.
+
 = 1.0.0 - 2026-12-16 =
 
 * First release: floating chat button with agents, greeting and business hours; WooCommerce product and cart order buttons; shortcode and block; Pakistani and international phone normalisation.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+
+Documentation only; no code changes.
 
 = 1.0.0 =
 

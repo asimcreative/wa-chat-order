@@ -8,6 +8,8 @@
 
 A floating WhatsApp chat button for any WordPress site, plus **"Order on WhatsApp"** buttons for WooCommerce products and the cart. Built for stores where customers would rather send a message than fill in a checkout form, which is a lot of stores in Pakistan and beyond.
 
+> Not affiliated with, endorsed or sponsored by WhatsApp or Meta. See [Trademark](#trademark).
+
 - No external requests, no tracking, no cookies, no jQuery on the front end (it only listens to WooCommerce's own jQuery variation events when WooCommerce has loaded jQuery).
 - Assets load only on pages that show a button.
 - Works without JavaScript: every button is a real link to `https://wa.me/...`; the scripts only add the extras.
