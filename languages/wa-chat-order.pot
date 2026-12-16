@@ -1,0 +1,627 @@
+# Copyright (C) 2026 Muhammad Asim Saleem
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-16T06:53:56+00:00\n"
+"Project-Id-Version: WA Chat & Order 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/asimcreative/wa-chat-order/issues\n"
+"X-Domain: wa-chat-order\n"
+
+#. Plugin Name of the plugin
+#: wa-chat-order.php:3
+#: src/Admin/SettingsPage.php:60
+#: src/Admin/SettingsPage.php:61
+msgid "WA Chat & Order"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wa-chat-order.php:4
+msgid "https://github.com/asimcreative/wa-chat-order"
+msgstr ""
+
+#. Description of the plugin
+#: wa-chat-order.php:5
+msgid "Floating WhatsApp chat button with agents and business hours, plus \"Order on WhatsApp\" buttons for WooCommerce products and the cart."
+msgstr ""
+
+#. Author of the plugin
+#: wa-chat-order.php:9
+msgid "Muhammad Asim Saleem"
+msgstr ""
+
+#. Author URI of the plugin
+#: wa-chat-order.php:10
+msgid "https://www.asimsaleem.dev"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:80
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:133
+msgid "Chat button"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:134
+#: src/Admin/SettingsPage.php:312
+msgid "Agents"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:135
+#: src/Admin/SettingsPage.php:331
+msgid "Business hours"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:139
+msgid "WooCommerce"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:177
+msgid "Floating chat button"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:178
+#: src/Admin/SettingsPage.php:332
+#: src/Admin/SettingsPage.php:362
+#: src/Admin/SettingsPage.php:393
+msgid "Enable"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:178
+msgid "Show the floating WhatsApp button on the site"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:181
+#: src/Admin/SettingsPage.php:660
+#: src/Settings.php:230
+#: blocks/button/index.js:50
+msgid "WhatsApp number"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:185
+msgid "Used when no agents are set up. Pakistani numbers like 0300 1234567 are converted automatically; other countries need the + or 00 prefix."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:189
+#: blocks/button/index.js:52
+msgid "Prefilled message"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:196
+msgid "{agent} is the chosen agent's name in the agent popup."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:201
+msgid "Link format"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:210
+msgid "Both open WhatsApp. wa.me is shorter; the api.whatsapp.com format can help with some older apps."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:213
+msgid "New tab"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:213
+msgid "Open WhatsApp links in a new tab"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:215
+msgid "Appearance"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:216
+#: src/Admin/SettingsPage.php:363
+#: src/Admin/SettingsPage.php:394
+#: blocks/button/index.js:49
+msgid "Button text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:216
+msgid "Read out by screen readers and shown as a tooltip."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:217
+msgid "Visible text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:217
+msgid "Show the button text next to the icon"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:220
+msgid "Position"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:226
+msgid "Bottom right"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:227
+msgid "Bottom left"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:233
+msgid "Side offset"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:245
+msgid "Bottom offset"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:255
+msgid "Button colour"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:256
+msgid "Icon colour"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:259
+msgid "Greeting bubble"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:265
+msgid "Optional short text shown in a bubble next to the button, e.g. \"Need help? Chat with us!\". Leave empty for no bubble."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:270
+msgid "Greeting delay"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:277
+msgid "seconds"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:281
+msgid "Where to show it"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:282
+msgid "Desktop"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:282
+msgid "Show on screens wider than 768px"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:283
+msgid "Mobile"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:283
+msgid "Show on screens up to 768px wide"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:286
+msgid "Pages"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:292
+msgid "Everywhere"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:293
+msgid "Only on the content selected below"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:297
+#: src/Admin/SettingsPage.php:595
+msgid "Content types"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:297
+msgid "Single entries and archives of these types."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:298
+msgid "Specific pages"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:299
+msgid "Front page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:299
+msgid "Also show on the front page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:314
+msgid "With one agent the button opens their chat directly. With two or more, visitors pick who to talk to from a small popup."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:318
+msgid "Team"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:319
+msgid "Popup title"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:320
+msgid "Popup intro"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:332
+msgid "Use business hours for the floating button"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:333
+msgid "Weekly schedule"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:336
+msgid "Outside hours"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:342
+msgid "Keep the button and show the offline message"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:343
+msgid "Hide the button"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:347
+msgid "Offline message"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:358
+msgid "Orders on WhatsApp"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:359
+#: src/Settings.php:230
+msgid "Order number"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:359
+msgid "Number that receives orders. Leave empty to use the main WhatsApp number (or the first agent)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:361
+msgid "Product page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:362
+msgid "Show an \"Order on WhatsApp\" button on product pages"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:366
+msgid "Placement"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:372
+msgid "Next to the Add to cart button"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:373
+msgid "Below the add to cart form"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:375
+msgid "\"Below the add to cart form\" also shows the button for out-of-stock products."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:380
+#: src/Admin/SettingsPage.php:397
+msgid "Message"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:387
+msgid "Lines whose placeholders are all empty (e.g. \"Option: {variation}\" on a simple product) are left out. Use *text* for bold in WhatsApp."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:390
+msgid "Add to cart"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:390
+msgid "Hide the regular Add to cart button on product pages"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:392
+msgid "Cart page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:393
+msgid "Show a \"Send order on WhatsApp\" button on the cart page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:504
+msgid "Test link"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:505
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:575
+msgid "Placeholders:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:635
+msgid "Hold Ctrl (Cmd on Mac) to select several pages."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:658
+msgid "Name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:659
+msgid "Role"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:661
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:683
+msgid "Add agent"
+msgstr ""
+
+#. translators: %d: maximum number of agents.
+#: src/Admin/SettingsPage.php:688
+#, php-format
+msgid "Rows without a valid number are not saved. Up to %d agents."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:709
+msgid "Agent name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:710
+msgid "e.g. Ayesha"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:716
+msgid "Agent role"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:717
+msgid "e.g. Sales"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:723
+msgid "Agent WhatsApp number"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:727
+msgid "Remove"
+msgstr ""
+
+#. translators: 1: timezone name, 2: URL of Settings > General.
+#: src/Admin/SettingsPage.php:746
+#, php-format
+msgid "Times use the site timezone (<strong>%1$s</strong>), which you can change under <a href=\"%2$s\">Settings &rsaquo; General</a>. If a closing time is earlier than the opening time, the shift runs past midnight. Use the same opening and closing time to stay open all day."
+msgstr ""
+
+#. translators: %s: current date and time.
+#: src/Admin/SettingsPage.php:759
+#, php-format
+msgid "Site time now: %s."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:765
+msgid "The saved schedule is open right now."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:766
+msgid "The saved schedule is closed right now."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:778
+msgid "Monday"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:779
+msgid "Tuesday"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:780
+msgid "Wednesday"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:781
+msgid "Thursday"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:782
+msgid "Friday"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:783
+msgid "Saturday"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:784
+msgid "Sunday"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:793
+msgid "Day"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:794
+msgid "Open"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:795
+msgid "Opens at"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:796
+msgid "Closes at"
+msgstr ""
+
+#. translators: %s: day of the week.
+#: src/Admin/SettingsPage.php:810
+#, php-format
+msgid "Open on %s"
+msgstr ""
+
+#. translators: %s: day of the week.
+#: src/Admin/SettingsPage.php:817
+#, php-format
+msgid "Opening time on %s"
+msgstr ""
+
+#. translators: %s: day of the week.
+#: src/Admin/SettingsPage.php:824
+#, php-format
+msgid "Closing time on %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:847
+msgid "Settings sections"
+msgstr ""
+
+#. translators: %s: author name linked to the author's website.
+#: src/Admin/SettingsPage.php:869
+#, php-format
+msgid "Developed by %s"
+msgstr ""
+
+#: src/Frontend/FloatingButton.php:240
+msgid "Dismiss message"
+msgstr ""
+
+#: src/Frontend/FloatingButton.php:280
+msgid "Close"
+msgstr ""
+
+#: src/Frontend/InlineButton.php:133
+msgid "WhatsApp button: no valid number. Set one under Settings > WA Chat & Order or pass number=\"+92 300 1234567\"."
+msgstr ""
+
+#: src/Frontend/InlineButton.php:140
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: src/Settings.php:94
+msgid "Hello! I have a question about {title}: {url}"
+msgstr ""
+
+#: src/Settings.php:97
+msgid "Chat with us on WhatsApp"
+msgstr ""
+
+#: src/Settings.php:115
+msgid "Start a conversation"
+msgstr ""
+
+#: src/Settings.php:116
+msgid "Choose who you would like to chat with."
+msgstr ""
+
+#: src/Settings.php:129
+msgid "We are offline right now. Leave a message and we will reply when we are back."
+msgstr ""
+
+#: src/Settings.php:135
+msgid "Order on WhatsApp"
+msgstr ""
+
+#: src/Settings.php:137
+msgid ""
+"Hello! I would like to order:\n"
+"\n"
+"*{product}*\n"
+"Option: {variation}\n"
+"Quantity: {quantity}\n"
+"Price: {price}\n"
+"\n"
+"{url}"
+msgstr ""
+
+#: src/Settings.php:140
+msgid "Send order on WhatsApp"
+msgstr ""
+
+#: src/Settings.php:141
+msgid ""
+"Hello! I would like to place this order from {site}:\n"
+"\n"
+"{cart_items}\n"
+"\n"
+"Total: {cart_total}"
+msgstr ""
+
+#. translators: 1: field label, 2: the number that was entered.
+#: src/Settings.php:325
+#, php-format
+msgid "%1$s \"%2$s\" is not a valid phone number, so the previous value was kept. Use the international format, e.g. +92 300 1234567."
+msgstr ""
+
+#. translators: %d: number of agents that were not saved.
+#: src/Settings.php:390
+#, php-format
+msgid "%d agent was not saved because the phone number is missing or invalid."
+msgid_plural "%d agents were not saved because their phone numbers are missing or invalid."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/WooCommerce/ProductButton.php:262
+msgid "Please choose product options before ordering on WhatsApp."
+msgstr ""
+
+#: blocks/button/index.js:48
+msgid "Button settings"
+msgstr ""
+
+#: blocks/button/index.js:49
+msgid "Leave empty for \"Chat on WhatsApp\"."
+msgstr ""
+
+#: blocks/button/index.js:50
+msgid "Optional, e.g. +92 300 1234567. Leave empty to use the number from the plugin settings."
+msgstr ""
+
+#: blocks/button/index.js:51
+msgid "Agent"
+msgstr ""
+
+#: blocks/button/index.js:51
+msgid "Optional agent name or position (1, 2, ...) from the plugin settings. Ignored when a number is set."
+msgstr ""
+
+#: blocks/button/index.js:52
+msgid "Optional. Placeholders: {site}, {title}, {url}. Leave empty to use the default message."
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block title"
+msgid "WhatsApp Button"
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block description"
+msgid "An inline button that opens a WhatsApp chat with a prefilled message."
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block keyword"
+msgid "whatsapp"
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block keyword"
+msgid "chat"
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block keyword"
+msgid "order"
+msgstr ""
