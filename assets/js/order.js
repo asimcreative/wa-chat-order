@@ -327,7 +327,8 @@
 
 		return formatPrice( amount, {
 			symbol: '',
-			format: plainText( totals.currency_prefix ) + '%2$s' + plainText( totals.currency_suffix ),
+			// Prefix/suffix often carry a meaningful space ("Rs "): do not trim them.
+			format: String( totals.currency_prefix || '' ) + '%2$s' + String( totals.currency_suffix || '' ),
 			decimals: minor,
 			decimal: totals.currency_decimal_separator || '.',
 			thousand: totals.currency_thousand_separator || '',
