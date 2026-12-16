@@ -103,13 +103,16 @@ final class MessageTemplateTest extends TestCase {
 		);
 	}
 
-	public function test_sale_price_markup_keeps_both_prices_readable() {
-		$price = '<del aria-hidden="true"><span class="amount">Rs&nbsp;3,000</span></del> <span class="screen-reader-text">Original price was: Rs 3,000.</span><ins><span class="amount">Rs&nbsp;2,500</span></ins>';
+	public function test_sale_price_markup_keeps_only_the_current_price() {
+		$price = '<del aria-hidden="true"><span class="amount">Rs&nbsp;3,000</span></del> <span class="screen-reader-text">Original price was: Rs 3,000.</span><ins><span class="amount">Rs&nbsp;2,500</span></ins><span class="screen-reader-text">Current price is: Rs 2,500.</span>';
 
-		$this->assertSame(
-			'Rs 3,000 Original price was: Rs 3,000.Rs 2,500',
-			MessageTemplate::to_plain_text( $price )
-		);
+		$this->assertSame( 'Rs 2,500', MessageTemplate::to_plain_text( $price ) );
+	}
+
+	public function test_screen_reader_text_is_dropped_from_price_ranges() {
+		$range = '<span class="woocommerce-Price-amount amount">Rs&nbsp;1,800</span> &ndash; <span class="woocommerce-Price-amount amount">Rs&nbsp;2,300</span><span class=\'screen-reader-text\'>Price range: Rs 1,800 through Rs 2,300</span>';
+
+		$this->assertSame( 'Rs 1,800 – Rs 2,300', MessageTemplate::to_plain_text( $range ) );
 	}
 
 	public function test_urdu_text_and_emoji_survive_untouched() {
