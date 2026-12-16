@@ -51,6 +51,20 @@ final class Plugin {
 	}
 
 	/**
+	 * Declares compatibility with WooCommerce features. The plugin never
+	 * reads or writes order data, so High-Performance Order Storage is
+	 * safe, and it does not alter the Cart or Checkout blocks.
+	 *
+	 * @return void
+	 */
+	public static function declare_woocommerce_compatibility() {
+		if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
+			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', WA_CHAT_ORDER_FILE, true );
+			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'cart_checkout_blocks', WA_CHAT_ORDER_FILE, true );
+		}
+	}
+
+	/**
 	 * Loads translations shipped in the plugin's languages folder.
 	 *
 	 * @return void

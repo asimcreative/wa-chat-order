@@ -27,4 +27,6 @@ define( 'WA_CHAT_ORDER_URL', plugin_dir_url( __FILE__ ) );
 
 require_once WA_CHAT_ORDER_DIR . 'src/autoload.php';
 
+// Hooked from the main file, as WooCommerce recommends, so it is in place early.
+add_action( 'before_woocommerce_init', array( \WAChatOrder\Plugin::class, 'declare_woocommerce_compatibility' ) );
 add_action( 'plugins_loaded', array( \WAChatOrder\Plugin::class, 'boot' ) );
