@@ -1,0 +1,35 @@
+{
+  "name": "asimcreative/wa-chat-order",
+  "description": "Floating WhatsApp chat button and \"Order on WhatsApp\" buttons for WordPress and WooCommerce.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://github.com/asimcreative/wa-chat-order",
+  "authors": [
+    {
+      "name": "Muhammad Asim Saleem",
+      "homepage": "https://www.asimsaleem.dev"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.6"
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "WAChatOrder\\": "src/",
+      "WAChatOrder\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "lint": "@php tests/lint.php"
+  },
+  "config": {
+    "platform": {
+      "php": "7.4.33"
+    },
+    "sort-packages": true
+  }
+}

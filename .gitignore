@@ -1,0 +1,11 @@
+/vendor/
+/composer.lock
+/.phpunit.result.cache
+/.phpunit.cache/
+/node_modules/
+/build/
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
