@@ -97,8 +97,7 @@
 
 /* "Hide Add to cart" option on product pages. */
 
-.wacho-hide-add-to-cart .single_add_to_cart_button,
-.wacho-hide-add-to-cart .wp-block-woocommerce-product-button .single_add_to_cart_button {
+.wacho-hide-add-to-cart .single_add_to_cart_button {
 	display: none !important;
 }
 
