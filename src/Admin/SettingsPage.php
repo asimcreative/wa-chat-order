@@ -201,7 +201,8 @@ final class SettingsPage {
 			'wacho_chat_basics',
 			array(
 				'rows'         => 3,
-				'placeholders' => array( 'site', 'title', 'url' ),
+				'placeholders' => array( 'site', 'title', 'url', 'agent' ),
+				'description'  => __( '{agent} is the chosen agent\'s name in the agent popup.', 'wa-chat-order' ),
 			)
 		);
 		$this->field(
