@@ -36,6 +36,8 @@ final class Plugin {
 		add_action( 'init', array( Settings::class, 'register' ) );
 		add_action( 'init', array( Frontend\Assets::class, 'register' ) );
 
+		Frontend\InlineButton::register();
+
 		if ( is_admin() ) {
 			( new Admin\SettingsPage() )->register();
 		} else {

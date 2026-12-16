@@ -58,18 +58,25 @@ final class Assets {
 	}
 
 	/**
-	 * A style attribute carrying the configured button colours as CSS variables.
+	 * The configured button colours as CSS custom properties.
 	 *
-	 * @return string Attribute with a leading space.
+	 * @return string CSS declarations (unescaped), or "" when a colour is invalid.
 	 */
-	public static function color_style_attribute() {
+	public static function color_css() {
 		$bg = sanitize_hex_color( (string) Settings::get( 'bg_color' ) );
 		$fg = sanitize_hex_color( (string) Settings::get( 'icon_color' ) );
 
-		if ( ! $bg || ! $fg ) {
-			return '';
-		}
+		return ( $bg && $fg ) ? '--wacho-bg:' . $bg . ';--wacho-fg:' . $fg . ';' : '';
+	}
 
-		return ' style="' . esc_attr( '--wacho-bg:' . $bg . ';--wacho-fg:' . $fg . ';' ) . '"';
+	/**
+	 * A style attribute carrying the configured button colours.
+	 *
+	 * @return string Attribute with a leading space, or "".
+	 */
+	public static function color_style_attribute() {
+		$css = self::color_css();
+
+		return '' === $css ? '' : ' style="' . esc_attr( $css ) . '"';
 	}
 }
