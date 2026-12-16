@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## [1.0.0] - 2026-12-16
+
+### Added
+
+- Floating WhatsApp chat button: left/right position, offsets, colours, optional visible label, greeting bubble with delay, desktop/mobile visibility, display rules for content types, pages and the front page.
+- Multiple agents (name, role, number) with an accessible picker popup.
+- Business hours per weekday in the site timezone, overnight shifts, offline message or hidden button outside hours, re-checked in the browser for cached pages.
+- WooCommerce "Order on WhatsApp" button on product pages with `{product}`, `{variation}`, `{quantity}`, `{price}`, `{url}` and `{site}` placeholders, following the selected variation and quantity.
+- Option to hide the regular Add to cart button on product pages.
+- "Send order on WhatsApp" button for the classic cart and the Cart block with `{cart_items}` and `{cart_total}`.
+- `[wa_chat_button]` shortcode and a server-rendered "WhatsApp Button" block.
+- Phone normalisation for Pakistani formats and international numbers with `+` or `00`.
+- Developer filters for settings, agents, visibility, placeholder values, messages and URLs.
+- HPOS and Cart/Checkout blocks compatibility declarations.
+- Uninstall cleanup, translation template, PHPUnit tests and coding standards configuration.
+
+[1.0.0]: https://github.com/asimcreative/wa-chat-order/releases/tag/v1.0.0
