@@ -1,0 +1,38 @@
+/* WA Chat & Order - settings screen. */
+
+.wacho-settings .form-table td > .description {
+	max-width: 46em;
+}
+
+.wacho-inline-check {
+	display: inline-block;
+	margin: 0 1.5em 0.5em 0;
+}
+
+.wacho-pages {
+	min-width: 20em;
+}
+
+.wacho-agents,
+.wacho-hours {
+	max-width: 46em;
+}
+
+.wacho-agents td,
+.wacho-hours td,
+.wacho-hours th {
+	vertical-align: middle;
+}
+
+.wacho-agents th:last-child,
+.wacho-agents td:last-child {
+	width: 6em;
+	text-align: right;
+}
+
+.wacho-credit {
+	margin-top: 2em;
+	padding-top: 1em;
+	border-top: 1px solid #dcdcde;
+	color: #50575e;
+}

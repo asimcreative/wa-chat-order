@@ -33,6 +33,10 @@ final class Plugin {
 		self::$booted = true;
 
 		add_action( 'init', array( __CLASS__, 'load_textdomain' ) );
+
+		if ( is_admin() ) {
+			( new Admin\SettingsPage() )->register();
+		}
 	}
 
 	/**
