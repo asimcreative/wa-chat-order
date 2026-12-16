@@ -76,7 +76,7 @@ final class MessageTemplate {
 		// screen-reader-only text, then every remaining tag.
 		$text = (string) preg_replace( '@<(script|style|del)\b[^>]*>.*?</\\1>@si', '', $text );
 		$text = (string) preg_replace( '@<(span|div|p)\b[^>]*\bclass=(["\'])[^"\']*\bscreen-reader-text\b[^"\']*\2[^>]*>.*?</\\1>@si', '', $text );
-		$text = strip_tags( $text );
+		$text = strip_tags( $text ); // phpcs:ignore WordPress.WP.AlternativeFunctions.strip_tags_strip_tags -- WordPress-free class; script/style contents are removed above.
 		$text = html_entity_decode( $text, ENT_QUOTES | ENT_HTML5, 'UTF-8' );
 		$text = self::normalize_newlines( $text );
 

@@ -9,12 +9,11 @@
 
 defined( 'ABSPATH' ) || exit;
 
-echo \WAChatOrder\Frontend\InlineButton::render( // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in render().
-	(array) $attributes,
-	get_block_wrapper_attributes(
-		array(
-			'class' => 'wacho-inline',
-			'style' => \WAChatOrder\Frontend\Assets::color_css(),
-		)
+$wacho_wrapper = get_block_wrapper_attributes(
+	array(
+		'class' => 'wacho-inline',
+		'style' => \WAChatOrder\Frontend\Assets::color_css(),
 	)
 );
+
+echo \WAChatOrder\Frontend\InlineButton::render( (array) $attributes, $wacho_wrapper ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in render().

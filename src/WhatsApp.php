@@ -153,8 +153,8 @@ final class WhatsApp {
 	/**
 	 * Escapes a WhatsApp URL for an href attribute.
 	 *
-	 * esc_url() strips encoded line breaks (%0A), which would flatten every
-	 * multi-line message. Links produced by LinkBuilder contain nothing but
+	 * WordPress' esc_url() strips encoded line breaks (%0A), which would
+	 * flatten every multi-line message. Links produced by LinkBuilder contain nothing but
 	 * the WhatsApp origin and percent-encoded text, so for those esc_attr()
 	 * is enough. Anything else (e.g. a URL changed through a filter) still
 	 * goes through esc_url().
