@@ -8,6 +8,8 @@ cd wp-content/plugins && git clone https://github.com/asimcreative/wa-chat-order
 
 [![CI](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml) [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE) [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://www.php.net/) [![WordPress 6.4+](https://img.shields.io/badge/WordPress-6.4%2B-21759b.svg)](https://wordpress.org/) [![WooCommerce 8.0+](https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg)](https://woocommerce.com/) [![HPOS compatible](https://img.shields.io/badge/HPOS-compatible-success.svg)](#woocommerce)
 
+![Product page on a local test store (WordPress 7.2, WooCommerce 11.3) with the "Order on WhatsApp" button next to Add to cart and the floating "Chat with us on WhatsApp" button with its greeting bubble](docs/screenshot-product-page.png)
+
 > Not affiliated with, endorsed or sponsored by WhatsApp or Meta. See [Trademark](#trademark).
 
 - No external requests, no tracking, no cookies, no jQuery on the front end (it only listens to WooCommerce's own jQuery variation events when WooCommerce has loaded jQuery).
@@ -41,6 +43,12 @@ cd wp-content/plugins && git clone https://github.com/asimcreative/wa-chat-order
 - `[wa_chat_button]` shortcode and a **WhatsApp Button** block (server-rendered, no build step).
 - Phone normalisation that understands Pakistani formats (`0300-1234567`, `+92 300 1234567`, `0092...`, even the common `+92 0300...` typo) and any international number written with `+` or `00`.
 - Messages handle Urdu, emoji, `&`, `#`, `?` and line breaks correctly (`*bold*` works too).
+
+## Screenshots
+
+![Settings, WA Chat & Order, WooCommerce tab: the order number, product page button text and placement, and the prefilled order message with placeholders](docs/screenshot-settings.png)
+
+Screenshots are from a local test store (WordPress 7.2, WooCommerce 11.3) with sample products and a test order.
 
 ## Requirements
 
