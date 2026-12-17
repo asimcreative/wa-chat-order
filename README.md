@@ -1,5 +1,6 @@
 # WA Chat & Order
 
+[![CI](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml)
 [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
 [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://www.php.net/)
 [![WordPress 6.4+](https://img.shields.io/badge/WordPress-6.4%2B-21759b.svg)](https://wordpress.org/)
