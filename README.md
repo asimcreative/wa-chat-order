@@ -1,13 +1,12 @@
-# WA Chat & Order
+# WA Chat & Order: WhatsApp chat button and Order on WhatsApp for WordPress and WooCommerce
 
-[![CI](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml)
-[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
-[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://www.php.net/)
-[![WordPress 6.4+](https://img.shields.io/badge/WordPress-6.4%2B-21759b.svg)](https://wordpress.org/)
-[![WooCommerce 8.0+](https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg)](https://woocommerce.com/)
-[![HPOS compatible](https://img.shields.io/badge/HPOS-compatible-success.svg)](#woocommerce)
+**WA Chat & Order** is a free, open-source WordPress plugin for shops and businesses that adds a floating WhatsApp chat button to any site, plus **"Order on WhatsApp"** buttons for WooCommerce products and the cart. It is built by [Muhammad Asim Saleem](https://www.asimsaleem.dev) for stores where customers would rather send a message than fill in a checkout form, which is a lot of stores in Pakistan and beyond.
 
-A floating WhatsApp chat button for any WordPress site, plus **"Order on WhatsApp"** buttons for WooCommerce products and the cart. Built for stores where customers would rather send a message than fill in a checkout form, which is a lot of stores in Pakistan and beyond.
+```bash
+cd wp-content/plugins && git clone https://github.com/asimcreative/wa-chat-order.git
+```
+
+[![CI](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml) [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE) [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://www.php.net/) [![WordPress 6.4+](https://img.shields.io/badge/WordPress-6.4%2B-21759b.svg)](https://wordpress.org/) [![WooCommerce 8.0+](https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg)](https://woocommerce.com/) [![HPOS compatible](https://img.shields.io/badge/HPOS-compatible-success.svg)](#woocommerce)
 
 > Not affiliated with, endorsed or sponsored by WhatsApp or Meta. See [Trademark](#trademark).
 
@@ -206,26 +205,49 @@ On product pages and the Cart block the browser rebuilds the message when the sh
 
 ## FAQ
 
-**Does it need WooCommerce?**
+### Is WA Chat & Order free?
+
+Yes. It is free and open source under the GPL v2 or later, with no paid add-ons.
+
+### Does it need WooCommerce?
+
 No. The chat button, agents, business hours, shortcode and block work on any WordPress site. The WooCommerce tab appears when WooCommerce is active.
 
-**Does it work with page caching?**
+### Does it work with page caching?
+
 Yes. Device visibility is CSS-only and business hours are re-checked in the browser using the site timezone, so a page cached at 17:59 does not keep saying "online" at 21:00.
 
-**Does it create orders in WooCommerce?**
+### Does it create orders in WooCommerce?
+
 No. It sends the order details to your WhatsApp; you confirm the order with the customer there. Nothing is stored.
 
-**Why is the Order button greyed out on a variable product?**
+### Which phone number formats are accepted?
+
+Pakistani mobiles in any common format (03001234567, 0300-1234567, +92 300 1234567, 0092 300 1234567, 923001234567, even +92 0300 1234567). Other countries need the + or 00 prefix, for example +44 20 7946 0958.
+
+### How do I add a WhatsApp button inside a page?
+
+Use the WhatsApp Button block or the `[wa_chat_button]` shortcode, for example `[wa_chat_button label="Ask us" align="center"]`. Attributes: number, agent (name or position), message, label, align and class.
+
+### Why is the Order button greyed out on a variable product?
+
 The shopper has not chosen all options yet. Clicking it explains what is missing and moves focus to the first option to choose.
 
-**Can I use my own icon or styling?**
-Colours are settings. Everything else can be styled with CSS: the floating button is `#wacho-chat .wacho-button`, order buttons are `.wacho-order-button`, inline buttons are `.wacho-inline-button`. CSS custom properties `--wacho-bg` and `--wacho-fg` carry the colours.
+### Can I use my own icon or styling?
 
-**Will it slow my site down?**
+Colours are settings. Everything else can be styled with CSS: the floating button is `#wacho-chat .wacho-button`, order buttons are `.wacho-order-button` and inline buttons are `.wacho-inline-button`, and the CSS custom properties `--wacho-bg` and `--wacho-fg` carry the colours.
+
+### Will it slow my site down?
+
 The floating button adds one stylesheet and one deferred script (about 4 KB together when gzipped, unminified source), only on pages that show it. Product and cart pages with an order button add another small pair (about 5 KB gzipped).
 
-**Is it accessible?**
-The buttons are real links with text, the agent picker is a labelled dialog that opens with Enter or Space, moves focus to the first agent, closes with Escape and returns focus. Animations are disabled for `prefers-reduced-motion`.
+### Is it accessible?
+
+The buttons are real links with text. The agent picker is a labelled dialog that opens with Enter or Space, moves focus to the first agent, closes with Escape and returns focus, and animations are disabled for `prefers-reduced-motion`.
+
+### Can developers change the messages?
+
+Yes. Filters include `wa_chat_order_product_message_vars`, `wa_chat_order_cart_message_vars`, `wa_chat_order_cart_item_template`, `wa_chat_order_message`, `wa_chat_order_whatsapp_url`, `wa_chat_order_agents`, `wa_chat_order_show_floating_button`, `wa_chat_order_show_product_button` and `wa_chat_order_settings`.
 
 ## Privacy
 
@@ -268,4 +290,4 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 GPL-2.0-or-later. See [LICENSE](LICENSE).
 
-Developed by [Asim Saleem](https://www.asimsaleem.dev).
+Built by [Muhammad Asim Saleem](https://www.asimsaleem.dev).
