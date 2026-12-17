@@ -1,11 +1,6 @@
 # WA Chat & Order
 
-[![CI](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml)
-[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
-[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://www.php.net/)
-[![WordPress 6.4+](https://img.shields.io/badge/WordPress-6.4%2B-21759b.svg)](https://wordpress.org/)
-[![WooCommerce 8.0+](https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg)](https://woocommerce.com/)
-[![HPOS compatible](https://img.shields.io/badge/HPOS-compatible-success.svg)](#woocommerce)
+[![CI](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/wa-chat-order/actions/workflows/ci.yml) [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE) [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://www.php.net/) [![WordPress 6.4+](https://img.shields.io/badge/WordPress-6.4%2B-21759b.svg)](https://wordpress.org/) [![WooCommerce 8.0+](https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg)](https://woocommerce.com/) [![HPOS compatible](https://img.shields.io/badge/HPOS-compatible-success.svg)](#woocommerce)
 
 A floating WhatsApp chat button for any WordPress site, plus **"Order on WhatsApp"** buttons for WooCommerce products and the cart. Built for stores where customers would rather send a message than fill in a checkout form, which is a lot of stores in Pakistan and beyond.
 
@@ -206,26 +201,19 @@ On product pages and the Cart block the browser rebuilds the message when the sh
 
 ## FAQ
 
-**Does it need WooCommerce?**
-No. The chat button, agents, business hours, shortcode and block work on any WordPress site. The WooCommerce tab appears when WooCommerce is active.
+**Does it need WooCommerce?** No. The chat button, agents, business hours, shortcode and block work on any WordPress site. The WooCommerce tab appears when WooCommerce is active.
 
-**Does it work with page caching?**
-Yes. Device visibility is CSS-only and business hours are re-checked in the browser using the site timezone, so a page cached at 17:59 does not keep saying "online" at 21:00.
+**Does it work with page caching?** Yes. Device visibility is CSS-only and business hours are re-checked in the browser using the site timezone, so a page cached at 17:59 does not keep saying "online" at 21:00.
 
-**Does it create orders in WooCommerce?**
-No. It sends the order details to your WhatsApp; you confirm the order with the customer there. Nothing is stored.
+**Does it create orders in WooCommerce?** No. It sends the order details to your WhatsApp; you confirm the order with the customer there. Nothing is stored.
 
-**Why is the Order button greyed out on a variable product?**
-The shopper has not chosen all options yet. Clicking it explains what is missing and moves focus to the first option to choose.
+**Why is the Order button greyed out on a variable product?** The shopper has not chosen all options yet. Clicking it explains what is missing and moves focus to the first option to choose.
 
-**Can I use my own icon or styling?**
-Colours are settings. Everything else can be styled with CSS: the floating button is `#wacho-chat .wacho-button`, order buttons are `.wacho-order-button`, inline buttons are `.wacho-inline-button`. CSS custom properties `--wacho-bg` and `--wacho-fg` carry the colours.
+**Can I use my own icon or styling?** Colours are settings. Everything else can be styled with CSS: the floating button is `#wacho-chat .wacho-button`, order buttons are `.wacho-order-button`, inline buttons are `.wacho-inline-button`. CSS custom properties `--wacho-bg` and `--wacho-fg` carry the colours.
 
-**Will it slow my site down?**
-The floating button adds one stylesheet and one deferred script (about 4 KB together when gzipped, unminified source), only on pages that show it. Product and cart pages with an order button add another small pair (about 5 KB gzipped).
+**Will it slow my site down?** The floating button adds one stylesheet and one deferred script (about 4 KB together when gzipped, unminified source), only on pages that show it. Product and cart pages with an order button add another small pair (about 5 KB gzipped).
 
-**Is it accessible?**
-The buttons are real links with text, the agent picker is a labelled dialog that opens with Enter or Space, moves focus to the first agent, closes with Escape and returns focus. Animations are disabled for `prefers-reduced-motion`.
+**Is it accessible?** The buttons are real links with text, the agent picker is a labelled dialog that opens with Enter or Space, moves focus to the first agent, closes with Escape and returns focus. Animations are disabled for `prefers-reduced-motion`.
 
 ## Privacy
 
