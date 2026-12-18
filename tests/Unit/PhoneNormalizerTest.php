@@ -32,6 +32,10 @@ final class PhoneNormalizerTest extends TestCase {
 			'tabs and newlines'          => array( " 0345\t1234567\n", '923451234567' ),
 			'plus prefix with trunk 0'   => array( '+92 0300 1234567', '923001234567' ),
 			'00 prefix with trunk 0'     => array( '0092-0300-1234567', '923001234567' ),
+			'en dash'                    => array( "0300\u{2013}1234567", '923001234567' ),
+			'em dash with spaces'        => array( "0300 \u{2014} 1234567", '923001234567' ),
+			'non-breaking hyphen'        => array( "+92\u{2011}300\u{2011}1234567", '923001234567' ),
+			'minus sign'                 => array( "0300\u{2212}1234567", '923001234567' ),
 		);
 	}
 
