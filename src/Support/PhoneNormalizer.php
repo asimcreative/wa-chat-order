@@ -50,8 +50,9 @@ final class PhoneNormalizer {
 	 * Normalises a phone number.
 	 *
 	 * Rules, in order:
-	 * 1. Whitespace (including non-breaking spaces), "-", "(", ")" and "."
-	 *    are removed.
+	 * 1. Whitespace (including non-breaking spaces), hyphens and other
+	 *    dashes (en dash, em dash, minus sign, ...), "(", ")" and "." are
+	 *    removed.
 	 * 2. Pakistani mobile numbers (local "03xx..." or with +92 / 0092 / 92,
 	 *    including the "+92 0300..." typo) become "92" followed by the
 	 *    ten-digit mobile number.
@@ -70,7 +71,7 @@ final class PhoneNormalizer {
 			return '';
 		}
 
-		$number = preg_replace( '/[\s\-().]+/u', '', (string) $raw );
+		$number = preg_replace( '/[\s\p{Pd}\x{2212}().]+/u', '', (string) $raw );
 
 		if ( null === $number || '' === $number ) {
 			return '';

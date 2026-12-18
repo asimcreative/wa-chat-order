@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- Phone numbers written with an en dash, em dash, non-breaking hyphen or minus sign instead of a plain hyphen (common when copied from a document or web page, e.g. `0300–1234567`) are now accepted in the settings and in the `number` attribute of the shortcode and block, instead of being rejected as invalid.
+
 ## [1.0.1] - 2026-12-16
 
 ### Changed
