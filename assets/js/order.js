@@ -336,6 +336,30 @@
 		} );
 	}
 
+	/**
+	 * Details of a cart line: the chosen variation and the data other plugins
+	 * add to the item (an engraving, a gift message), as the cart shows them.
+	 * Mirrors wc_get_formatted_cart_item_data(), which the server uses.
+	 *
+	 * @param {Object} item Cart item from the store.
+	 * @return {string[]} "Label: value" texts.
+	 */
+	function itemDetails( item ) {
+		var details = ( item.variation || [] ).map( function ( attribute ) {
+			return plainText( attribute.attribute ) + ': ' + plainText( attribute.value );
+		} );
+
+		( item.item_data || [] ).forEach( function ( data ) {
+			var label = plainText( data.key || data.name );
+			var value = plainText( data.display || data.value ).replace( /\n+/g, ', ' );
+			if ( ! data.hidden && value ) {
+				details.push( label ? label + ': ' + value : value );
+			}
+		} );
+
+		return details;
+	}
+
 	function cartVarsFromStore( config, cart ) {
 		var lines = ( cart.items || [] ).map( function ( item ) {
 			var totals = item.totals || {};
@@ -343,9 +367,7 @@
 			if ( config.pricesIncludeTax ) {
 				lineTotal += parseInt( totals.line_total_tax, 10 ) || 0;
 			}
-			var details = ( item.variation || [] ).map( function ( attribute ) {
-				return plainText( attribute.attribute ) + ': ' + plainText( attribute.value );
-			} );
+			var details = itemDetails( item );
 			var name = plainText( item.name ) + ( details.length ? ' (' + details.join( ', ' ) + ')' : '' );
 
 			return render( config.itemTemplate, {
