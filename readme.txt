@@ -6,7 +6,7 @@ Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 11.3
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -103,6 +103,12 @@ The plugin makes no external HTTP requests, sets no cookies and collects no data
 
 == Changelog ==
 
+= 1.0.2 - 2026-12-21 =
+
+* Fixed: phone numbers written with an en dash or another Unicode dash are accepted instead of being rejected.
+* Fixed: the trunk zero in brackets, as in +44 (0)20 7946 0958, is dropped, so the link opens the right number.
+* Fixed: item details added by other plugins are included in the message of the WooCommerce Cart block button.
+
 = 1.0.1 - 2026-12-16 =
 
 * Documentation: the README states near the top that the plugin is not affiliated with WhatsApp or Meta.
@@ -112,6 +118,10 @@ The plugin makes no external HTTP requests, sets no cookies and collects no data
 * First release: floating chat button with agents, greeting and business hours; WooCommerce product and cart order buttons; shortcode and block; Pakistani and international phone normalisation.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+
+Fixes for phone numbers with a bracketed zero or Unicode dashes, and for item details in the Cart block message.
 
 = 1.0.1 =
 
