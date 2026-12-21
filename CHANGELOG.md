@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## [1.0.2] - 2026-12-21
 
 ### Fixed
 
@@ -32,5 +32,6 @@ All notable changes to this project are documented here. The format follows [Kee
 - HPOS and Cart/Checkout blocks compatibility declarations.
 - Uninstall cleanup, translation template, PHPUnit tests and coding standards configuration.
 
+[1.0.2]: https://github.com/asimcreative/wa-chat-order/releases/tag/v1.0.2
 [1.0.1]: https://github.com/asimcreative/wa-chat-order/releases/tag/v1.0.1
 [1.0.0]: https://github.com/asimcreative/wa-chat-order/releases/tag/v1.0.0

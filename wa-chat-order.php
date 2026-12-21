@@ -3,7 +3,7 @@
  * Plugin Name:       WA Chat & Order
  * Plugin URI:        https://github.com/asimcreative/wa-chat-order
  * Description:       Floating WhatsApp chat button with agents and business hours, plus "Order on WhatsApp" buttons for WooCommerce products and the cart.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Muhammad Asim Saleem
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WA_CHAT_ORDER_VERSION', '1.0.1' );
+define( 'WA_CHAT_ORDER_VERSION', '1.0.2' );
 define( 'WA_CHAT_ORDER_FILE', __FILE__ );
 define( 'WA_CHAT_ORDER_DIR', plugin_dir_path( __FILE__ ) );
 define( 'WA_CHAT_ORDER_URL', plugin_dir_url( __FILE__ ) );
