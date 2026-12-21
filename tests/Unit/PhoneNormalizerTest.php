@@ -31,6 +31,7 @@ final class PhoneNormalizerTest extends TestCase {
 			'non-breaking space'         => array( "0321\u{00A0}1234567", '923211234567' ),
 			'tabs and newlines'          => array( " 0345\t1234567\n", '923451234567' ),
 			'plus prefix with trunk 0'   => array( '+92 0300 1234567', '923001234567' ),
+			'plus prefix with (0)'       => array( '+92 (0)300 1234567', '923001234567' ),
 			'00 prefix with trunk 0'     => array( '0092-0300-1234567', '923001234567' ),
 			'en dash'                    => array( "0300\u{2013}1234567", '923001234567' ),
 			'em dash with spaces'        => array( "0300 \u{2014} 1234567", '923001234567' ),
@@ -60,6 +61,10 @@ final class PhoneNormalizerTest extends TestCase {
 			'saudi with plus'        => array( '+966 5 1234 5678', '966512345678' ),
 			'already international'  => array( '14155550123', '14155550123' ),
 			'pakistani landline +92' => array( '+92 21 3456 7890', '922134567890' ),
+			'uk with (0)'            => array( '+44 (0)20 7946 0958', '442079460958' ),
+			'german with 00 and (0)' => array( '0049 (0) 151 23456789', '4915123456789' ),
+			'landline +92 with (0)'  => array( '+92 (0)21 3456 7890', '922134567890' ),
+			'(0) later in a number'  => array( '+44 20 7946 (0)958', '442079460958' ),
 		);
 	}
 
