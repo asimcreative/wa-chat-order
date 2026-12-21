@@ -47,12 +47,20 @@ final class PhoneNormalizer {
 	const PAKISTAN_MOBILE_WITH_TRUNK_ZERO = '/^(?:\+92|0092|92)0(3\d{9})$/';
 
 	/**
+	 * The trunk zero in brackets after a country code, as printed on many
+	 * business cards: +44 (0)20 7946 0958. It is only dialled inside the
+	 * country, so it must not end up in the link.
+	 */
+	const BRACKETED_TRUNK_ZERO = '/^((?:\+|00)[1-9]\d{0,2})\(0\)/';
+
+	/**
 	 * Normalises a phone number.
 	 *
 	 * Rules, in order:
 	 * 1. Whitespace (including non-breaking spaces), hyphens and other
-	 *    dashes (en dash, em dash, minus sign, ...), "(", ")" and "." are
-	 *    removed.
+	 *    dashes (en dash, em dash, minus sign, ...) and "." are removed,
+	 *    then a "(0)" right after an international country code, then all
+	 *    other brackets.
 	 * 2. Pakistani mobile numbers (local "03xx..." or with +92 / 0092 / 92,
 	 *    including the "+92 0300..." typo) become "92" followed by the
 	 *    ten-digit mobile number.
@@ -71,9 +79,16 @@ final class PhoneNormalizer {
 			return '';
 		}
 
-		$number = preg_replace( '/[\s\p{Pd}\x{2212}().]+/u', '', (string) $raw );
+		$number = preg_replace( '/[\s\p{Pd}\x{2212}.]+/u', '', (string) $raw );
 
-		if ( null === $number || '' === $number ) {
+		if ( null === $number ) {
+			return '';
+		}
+
+		$number = (string) preg_replace( self::BRACKETED_TRUNK_ZERO, '$1', $number );
+		$number = str_replace( array( '(', ')' ), '', $number );
+
+		if ( '' === $number ) {
 			return '';
 		}
 

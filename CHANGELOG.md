@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Fixed
 
 - Phone numbers written with an en dash, em dash, non-breaking hyphen or minus sign instead of a plain hyphen (common when copied from a document or web page, e.g. `0300–1234567`) are now accepted in the settings and in the `number` attribute of the shortcode and block, instead of being rejected as invalid.
+- International numbers with the trunk zero in brackets, such as `+44 (0)20 7946 0958`, no longer keep that zero. The link went to `4402079460958`, a number that does not exist, without any warning. `+92 (0)21 3456 7890` was rejected and is accepted now.
 
 ## [1.0.1] - 2026-12-16
 
